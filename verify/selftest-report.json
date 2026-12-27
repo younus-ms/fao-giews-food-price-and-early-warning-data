@@ -1,0 +1,63 @@
+{
+ "report": {
+  "langs": {
+   "en": {
+    "screens": {
+     "overview": {},
+     "series": {
+      "countries": 23
+     },
+     "compare": {
+      "boxes": 2,
+      "selected": 2
+     },
+     "sim": {
+      "sim0": true,
+      "sim1": true,
+      "sim2": true,
+      "sim3": true,
+      "sim4": true
+     },
+     "analyses": {
+      "cards": 134,
+      "sections": 9,
+      "countries": 25
+     },
+     "sources": {}
+    },
+    "explains": 153
+   },
+   "ar": {
+    "screens": {
+     "overview": {},
+     "series": {
+      "countries": 23
+     },
+     "compare": {
+      "boxes": 2,
+      "selected": 2
+     },
+     "sim": {
+      "sim0": true,
+      "sim1": true,
+      "sim2": true,
+      "sim3": true,
+      "sim4": true
+     },
+     "analyses": {
+      "cards": 134,
+      "sections": 9,
+      "countries": 25
+     },
+     "sources": {}
+    },
+    "explains": 153
+   }
+  },
+  "actions": 1189,
+  "opens": 0,
+  "errors": [],
+  "analysisCount": 134
+ },
+ "cdpErrors": []
+}

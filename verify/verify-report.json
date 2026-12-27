@@ -1,0 +1,280 @@
+{
+ "rows": [
+  {
+   "label": "EGY wheat flour 12m real",
+   "expected": -4.901961,
+   "printed": -4.9,
+   "ok": true,
+   "where": "analysis #1"
+  },
+  {
+   "label": "EGY wheat flour 60m real",
+   "expected": 20.247934,
+   "printed": 20.2,
+   "ok": true,
+   "where": "analysis #2"
+  },
+  {
+   "label": "EGY rice 12m real",
+   "expected": -8.928571,
+   "printed": -8.9,
+   "ok": true,
+   "where": "analysis #7"
+  },
+  {
+   "label": "EGY sugar 12m real",
+   "expected": -16.376307,
+   "printed": -16.4,
+   "ok": true,
+   "where": "analysis #13"
+  },
+  {
+   "label": "EGY onions 12m real",
+   "expected": 12.676056,
+   "printed": 12.7,
+   "ok": true,
+   "where": "analysis #16"
+  },
+  {
+   "label": "EGY potatoes 12m real",
+   "expected": 58.28877,
+   "printed": 58.3,
+   "ok": true,
+   "where": "analysis #18"
+  },
+  {
+   "label": "EGY beef 12m real",
+   "expected": -2.889761,
+   "printed": -2.9,
+   "ok": true,
+   "where": "analysis #21"
+  },
+  {
+   "label": "EGY packaged rice 60m real",
+   "expected": 6.108597,
+   "printed": 6.1,
+   "ok": true,
+   "where": "analysis #11"
+  },
+  {
+   "label": "SAU wheat flour 12m",
+   "expected": -1.754386,
+   "printed": -1.8,
+   "ok": true,
+   "where": "analysis #32"
+  },
+  {
+   "label": "JOR wheat flour 12m",
+   "expected": -2.531646,
+   "printed": -2.5,
+   "ok": true,
+   "where": "analysis #40"
+  },
+  {
+   "label": "LBN rice 12m",
+   "expected": -10.700316,
+   "printed": -10.7,
+   "ok": true,
+   "where": "analysis #48"
+  },
+  {
+   "label": "YEM wheat flour 12m",
+   "expected": 14.749082,
+   "printed": 14.7,
+   "ok": true,
+   "where": "analysis #60"
+  },
+  {
+   "label": "SDN sorghum 12m",
+   "expected": 678.33935,
+   "printed": 678.3,
+   "ok": true,
+   "where": "analysis #78"
+  },
+  {
+   "label": "ETH wheat 12m",
+   "expected": 3.5252,
+   "printed": 3.5,
+   "ok": true,
+   "where": "analysis #82"
+  },
+  {
+   "label": "TCD millet 12m",
+   "expected": 8.329619,
+   "printed": 8.3,
+   "ok": true,
+   "where": "analysis #72"
+  },
+  {
+   "label": "ZAF maize 12m",
+   "expected": 0.931705,
+   "printed": 0.9,
+   "ok": true,
+   "where": "analysis #100"
+  },
+  {
+   "label": "TUR wheat flour 12m",
+   "expected": -5.844156,
+   "printed": -5.8,
+   "ok": true,
+   "where": "analysis #94"
+  },
+  {
+   "label": "KEN maize 12m",
+   "expected": -5.771708,
+   "printed": -5.8,
+   "ok": true,
+   "where": "analysis #86"
+  },
+  {
+   "label": "SYR wheat flour 12m (nominal)",
+   "expected": 26.242433,
+   "printed": 26.2,
+   "ok": true,
+   "where": "analysis #50"
+  },
+  {
+   "label": "SOM sorghum 12m (nominal)",
+   "expected": 4.895105,
+   "printed": 4.9,
+   "ok": true,
+   "where": "analysis #88"
+  },
+  {
+   "label": "EGY wheat flour anomaly",
+   "expected": -15.749855,
+   "printed": -15.7,
+   "ok": true,
+   "where": "analysis #3"
+  },
+  {
+   "label": "EGY tomatoes anomaly",
+   "expected": -6.001446,
+   "printed": -6,
+   "ok": true,
+   "where": "analysis #31"
+  },
+  {
+   "label": "SAU sugar anomaly",
+   "expected": -2.097664,
+   "printed": -2.1,
+   "ok": true,
+   "where": "analysis #37"
+  },
+  {
+   "label": "JOR rice anomaly",
+   "expected": -1.980198,
+   "printed": -2,
+   "ok": true,
+   "where": "analysis #43"
+  },
+  {
+   "label": "SDN millet anomaly",
+   "expected": 377.234401,
+   "printed": 377.2,
+   "ok": true,
+   "where": "analysis #81"
+  },
+  {
+   "label": "ETH teff anomaly",
+   "expected": 18.410613,
+   "printed": 18.4,
+   "ok": true,
+   "where": "analysis #85"
+  },
+  {
+   "label": "EGY wheat flour CV60",
+   "expected": 15.431026,
+   "printed": 15.4,
+   "ok": true,
+   "where": "analysis #25"
+  },
+  {
+   "label": "EGY beef CV60",
+   "expected": 12.361936,
+   "printed": 12.4,
+   "ok": true,
+   "where": "analysis #30"
+  },
+  {
+   "label": "ZAF bread CV60",
+   "expected": 3.703818,
+   "printed": 3.7,
+   "ok": true,
+   "where": "analysis #104"
+  },
+  {
+   "label": "EGY wheat flour gap share",
+   "expected": 0.704225,
+   "printed": 0.7,
+   "ok": true,
+   "where": "analysis #26"
+  },
+  {
+   "label": "EGY wheat flour vs benchmark",
+   "expected": 1.4236,
+   "printed": 1.42,
+   "ok": true,
+   "where": "analysis #109"
+  },
+  {
+   "label": "EGY rice vs benchmark",
+   "expected": 0.919271,
+   "printed": 0.92,
+   "ok": true,
+   "where": "analysis #110"
+  },
+  {
+   "label": "ZAF maize vs benchmark",
+   "expected": 1.103084,
+   "printed": 1.1,
+   "ok": true,
+   "where": "analysis #113"
+  },
+  {
+   "label": "JOR wheat flour vs benchmark",
+   "expected": 3.312844,
+   "printed": 3.31,
+   "ok": true,
+   "where": "analysis #111"
+  },
+  {
+   "label": "SAU basmati rice vs benchmark",
+   "expected": 4.164965,
+   "printed": 4.16,
+   "ok": true,
+   "where": "analysis #112"
+  },
+  {
+   "label": "Egypt basket cost, latest month",
+   "expected": 1903.17,
+   "printed": 1903.17,
+   "ok": true,
+   "where": "sim:basket"
+  },
+  {
+   "label": "Egypt basket cost, 12 months earlier",
+   "expected": 1780.5,
+   "printed": 1780.5,
+   "ok": true,
+   "where": "sim:basket"
+  },
+  {
+   "label": "India rice April 2024 published value",
+   "expected": 0,
+   "printed": 0,
+   "ok": true,
+   "where": "analysis #129"
+  },
+  {
+   "label": "Lebanon 900g per-kg factor effect",
+   "expected": 19,
+   "printed": 19,
+   "ok": true,
+   "where": "analysis #130"
+  }
+ ],
+ "errors": [],
+ "pass": 39,
+ "total": 39
+}

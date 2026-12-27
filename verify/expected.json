@@ -1,0 +1,395 @@
+{
+ "checks": [
+  {
+   "label": "EGY wheat flour 12m real",
+   "iso": "EGY",
+   "cm": "Wheat (flour)",
+   "kind": "change",
+   "months": 12,
+   "field": "real",
+   "expected": -4.901961,
+   "working": "202510 -> 202610 : 3.06 -> 2.91"
+  },
+  {
+   "label": "EGY wheat flour 60m real",
+   "iso": "EGY",
+   "cm": "Wheat (flour)",
+   "kind": "change",
+   "months": 60,
+   "field": "real",
+   "expected": 20.247934,
+   "working": "202110 -> 202610 : 2.42 -> 2.91"
+  },
+  {
+   "label": "EGY rice 12m real",
+   "iso": "EGY",
+   "cm": "Rice (unpackaged)",
+   "kind": "change",
+   "months": 12,
+   "field": "real",
+   "expected": -8.928571,
+   "working": "202510 -> 202610 : 3.92 -> 3.57"
+  },
+  {
+   "label": "EGY sugar 12m real",
+   "iso": "EGY",
+   "cm": "Sugar",
+   "kind": "change",
+   "months": 12,
+   "field": "real",
+   "expected": -16.376307,
+   "working": "202510 -> 202610 : 5.74 -> 4.8"
+  },
+  {
+   "label": "EGY onions 12m real",
+   "iso": "EGY",
+   "cm": "Onions",
+   "kind": "change",
+   "months": 12,
+   "field": "real",
+   "expected": 12.676056,
+   "working": "202510 -> 202610 : 2.13 -> 2.4"
+  },
+  {
+   "label": "EGY potatoes 12m real",
+   "iso": "EGY",
+   "cm": "Potatoes",
+   "kind": "change",
+   "months": 12,
+   "field": "real",
+   "expected": 58.28877,
+   "working": "202510 -> 202610 : 1.87 -> 2.96"
+  },
+  {
+   "label": "EGY beef 12m real",
+   "iso": "EGY",
+   "cm": "Beef meat",
+   "kind": "change",
+   "months": 12,
+   "field": "real",
+   "expected": -2.889761,
+   "working": "202510 -> 202610 : 56.06 -> 54.44"
+  },
+  {
+   "label": "EGY packaged rice 60m real",
+   "iso": "EGY",
+   "cm": "Rice (packaged)",
+   "kind": "change",
+   "months": 60,
+   "field": "real",
+   "expected": 6.108597,
+   "working": "202110 -> 202610 : 4.42 -> 4.69"
+  },
+  {
+   "label": "SAU wheat flour 12m",
+   "iso": "SAU",
+   "cm": "Wheat (flour, white)",
+   "kind": "change",
+   "months": 12,
+   "field": "real",
+   "expected": -1.754386,
+   "working": "202511 -> 202611 : 3.42 -> 3.36"
+  },
+  {
+   "label": "JOR wheat flour 12m",
+   "iso": "JOR",
+   "cm": "Wheat (flour)",
+   "kind": "change",
+   "months": 12,
+   "field": "real",
+   "expected": -2.531646,
+   "working": "202510 -> 202610 : 0.79 -> 0.77"
+  },
+  {
+   "label": "LBN rice 12m",
+   "iso": "LBN",
+   "cm": "Rice (Egyptian, imported)",
+   "kind": "change",
+   "months": 12,
+   "field": "real",
+   "expected": -10.700316,
+   "working": "202112 -> 202212 : 1861.16 -> 1662.01"
+  },
+  {
+   "label": "YEM wheat flour 12m",
+   "iso": "YEM",
+   "cm": "Wheat (flour, imported)",
+   "kind": "change",
+   "months": 12,
+   "field": "local",
+   "expected": 14.749082,
+   "working": "202511 -> 202611 : 817.0 -> 937.5"
+  },
+  {
+   "label": "SDN sorghum 12m",
+   "iso": "SDN",
+   "cm": "Sorghum",
+   "kind": "change",
+   "months": 12,
+   "field": "real",
+   "expected": 678.33935,
+   "working": "202511 -> 202611 : 2.77 -> 21.56"
+  },
+  {
+   "label": "ETH wheat 12m",
+   "iso": "ETH",
+   "cm": "Wheat (white)",
+   "kind": "change",
+   "months": 12,
+   "field": "real",
+   "expected": 3.5252,
+   "working": "202204 -> 202304 : 567.06 -> 587.05"
+  },
+  {
+   "label": "TCD millet 12m",
+   "iso": "TCD",
+   "cm": "Millet",
+   "kind": "change",
+   "months": 12,
+   "field": "real",
+   "expected": 8.329619,
+   "working": "202309 -> 202409 : 201.93 -> 218.75"
+  },
+  {
+   "label": "ZAF maize 12m",
+   "iso": "ZAF",
+   "cm": "Maize (white)",
+   "kind": "change",
+   "months": 12,
+   "field": "real",
+   "expected": 0.931705,
+   "working": "202511 -> 202611 : 1749.48 -> 1765.78"
+  },
+  {
+   "label": "TUR wheat flour 12m",
+   "iso": "TUR",
+   "cm": "Wheat (flour)",
+   "kind": "change",
+   "months": 12,
+   "field": "real",
+   "expected": -5.844156,
+   "working": "202511 -> 202611 : 1.54 -> 1.45"
+  },
+  {
+   "label": "KEN maize 12m",
+   "iso": "KEN",
+   "cm": "Maize (white)",
+   "kind": "change",
+   "months": 12,
+   "field": "real",
+   "expected": -5.771708,
+   "working": "202510 -> 202610 : 38.81 -> 36.57"
+  },
+  {
+   "label": "SYR wheat flour 12m (nominal)",
+   "iso": "SYR",
+   "cm": "Wheat (flour, imported)",
+   "kind": "change",
+   "months": 12,
+   "field": "local",
+   "expected": 26.242433,
+   "working": "202509 -> 202609 : 71.03 -> 89.67"
+  },
+  {
+   "label": "SOM sorghum 12m (nominal)",
+   "iso": "SOM",
+   "cm": "Sorghum (red)",
+   "kind": "change",
+   "months": 12,
+   "field": "local",
+   "expected": 4.895105,
+   "working": "202510 -> 202610 : 14300.0 -> 15000.0"
+  },
+  {
+   "label": "EGY wheat flour anomaly",
+   "iso": "EGY",
+   "cm": "Wheat (flour)",
+   "kind": "anomaly",
+   "months": 0,
+   "field": "real",
+   "expected": -15.749855,
+   "working": "end 202610 value 2.91 vs mean 3.4540000000000006 of [3.06, 3.34, 4.99, 3.46, 2.42]"
+  },
+  {
+   "label": "EGY tomatoes anomaly",
+   "iso": "EGY",
+   "cm": "Tomatoes",
+   "kind": "anomaly",
+   "months": 0,
+   "field": "real",
+   "expected": -6.001446,
+   "working": "end 202610 value 2.6 vs mean 2.7659999999999996 of [2.85, 3.75, 2.85, 1.85, 2.53]"
+  },
+  {
+   "label": "SAU sugar anomaly",
+   "iso": "SAU",
+   "cm": "Sugar",
+   "kind": "anomaly",
+   "months": 0,
+   "field": "real",
+   "expected": -2.097664,
+   "working": "end 202611 value 28.75 vs mean 29.366000000000003 of [30.35, 32.83, 31.0, 27.0, 25.65]"
+  },
+  {
+   "label": "JOR rice anomaly",
+   "iso": "JOR",
+   "cm": "Rice (Imported)",
+   "kind": "anomaly",
+   "months": 0,
+   "field": "real",
+   "expected": -1.980198,
+   "working": "end 202610 value 0.99 vs mean 1.01 of [1.0, 1.03, 1.02, 0.99, 1.01]"
+  },
+  {
+   "label": "SDN millet anomaly",
+   "iso": "SDN",
+   "cm": "Millet",
+   "kind": "anomaly",
+   "months": 0,
+   "field": "real",
+   "expected": 377.234401,
+   "working": "end 202611 value 22.64 vs mean 4.744 of [5.24, 6.28, 2.78, 6.4, 3.02]"
+  },
+  {
+   "label": "ETH teff anomaly",
+   "iso": "ETH",
+   "cm": "Teff (mixed)",
+   "kind": "anomaly",
+   "months": 0,
+   "field": "real",
+   "expected": 18.410613,
+   "working": "end 202304 value 919.34 vs mean 776.4 of [686.69, 903.67, 908.04, 697.02, 686.58]"
+  },
+  {
+   "label": "EGY wheat flour CV60",
+   "iso": "EGY",
+   "cm": "Wheat (flour)",
+   "kind": "volatility",
+   "months": 0,
+   "field": "real",
+   "expected": 15.431026,
+   "working": "n=60 mean=3.4051666666666667 sd=0.5254521593365208"
+  },
+  {
+   "label": "EGY beef CV60",
+   "iso": "EGY",
+   "cm": "Beef meat",
+   "kind": "volatility",
+   "months": 0,
+   "field": "real",
+   "expected": 12.361936,
+   "working": "n=60 mean=55.907666666666664 sd=6.9112699332608525"
+  },
+  {
+   "label": "ZAF bread CV60",
+   "iso": "ZAF",
+   "cm": "Bread (white)",
+   "kind": "volatility",
+   "months": 0,
+   "field": "real",
+   "expected": 3.703818,
+   "working": "n=60 mean=9.246833333333335 sd=0.34248588572509664"
+  },
+  {
+   "label": "EGY wheat flour gap share",
+   "iso": "EGY",
+   "cm": "Wheat (flour)",
+   "kind": "gap",
+   "months": 0,
+   "field": "local",
+   "expected": 0.704225,
+   "working": "missing 1 of 142"
+  },
+  {
+   "label": "EGY wheat flour vs benchmark",
+   "iso": "EGY",
+   "cm": "Wheat (flour)",
+   "kind": "benchmark",
+   "months": 0,
+   "field": "usd",
+   "expected": 1.4236,
+   "working": "domestic 0.4500 usd/kg / bench 0.3161 = 1.4236"
+  },
+  {
+   "label": "EGY rice vs benchmark",
+   "iso": "EGY",
+   "cm": "Rice (unpackaged)",
+   "kind": "benchmark",
+   "months": 0,
+   "field": "usd",
+   "expected": 0.919271,
+   "working": "domestic 0.5500 usd/kg / bench 0.5983 = 0.9193"
+  },
+  {
+   "label": "ZAF maize vs benchmark",
+   "iso": "ZAF",
+   "cm": "Maize (white)",
+   "kind": "benchmark",
+   "months": 0,
+   "field": "usd",
+   "expected": 1.103084,
+   "working": "domestic 0.2318 usd/kg / bench 0.2101 = 1.1031"
+  },
+  {
+   "label": "JOR wheat flour vs benchmark",
+   "iso": "JOR",
+   "cm": "Wheat (flour)",
+   "kind": "benchmark",
+   "months": 0,
+   "field": "usd",
+   "expected": 3.312844,
+   "working": "domestic 1.0472 usd/kg / bench 0.3161 = 3.3128"
+  },
+  {
+   "label": "SAU basmati rice vs benchmark",
+   "iso": "SAU",
+   "cm": "Rice (Basmati, White Indian)",
+   "kind": "benchmark",
+   "months": 0,
+   "field": "usd",
+   "expected": 4.164965,
+   "working": "domestic 2.5500 usd/kg / bench 0.6122 = 4.1650"
+  },
+  {
+   "label": "Egypt basket cost, latest month",
+   "iso": "EGY",
+   "cm": "BASKET",
+   "kind": "basket",
+   "months": 0,
+   "field": "local",
+   "expected": 1903.17,
+   "working": "9 items, month 202610"
+  },
+  {
+   "label": "Egypt basket cost, 12 months earlier",
+   "iso": "EGY",
+   "cm": "BASKET",
+   "kind": "basket_prev",
+   "months": 0,
+   "field": "local",
+   "expected": 1780.5,
+   "working": "month 202510"
+  },
+  {
+   "label": "India rice April 2024 published value",
+   "iso": "IPS",
+   "cm": "Rice (25% broken)",
+   "kind": "zero",
+   "months": 0,
+   "field": "local",
+   "expected": 0.0,
+   "working": "raw value at 202404"
+  },
+  {
+   "label": "Lebanon 900g per-kg factor effect",
+   "iso": "LBN",
+   "cm": "Rice (Egyptian, imported)",
+   "kind": "convfix",
+   "months": 0,
+   "field": "usd",
+   "expected": 19.0,
+   "working": "1 - 0.9/1.1111"
+  }
+ ],
+ "count": 39
+}
