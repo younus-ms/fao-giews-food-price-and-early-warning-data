@@ -1,5 +1,8 @@
 # أسعار الغذاء والإنذار المبكر — FAO GIEWS · Food prices and early warning
 
+**أسئلة يجيبها:** أي المحاصيل قفز سعرها؟ وأين يظهر الإنذار المبكر قبل الأزمة؟
+**Questions it answers:** Which commodities jumped in price, and where does early warning appear before the crisis?
+
 > **البيانات غير مضمّنة في هذا المستودع** — ترخيص المصدر لا يسمح بإعادة توزيع البيانات. الكود وسكربتات البناء والتحليلات موجودة كاملة، وطريقة تنزيل البيانات من المصدر مشروحة في قسم تحديث البيانات أدناه.
 > **The data is not included in this repository** — the source licence does not permit redistribution. The code, build scripts and analyses are complete; how to fetch the data yourself is described in the data-refresh section below.
 
@@ -93,3 +96,17 @@ The data is **CC BY-NC-SA 4.0** (attribution, non-commercial, share-alike). **Co
 | `LOG.md` | Build log: what was pulled, when, what broke, what was fixed. | سجل البناء: ما سُحب ومتى وما تعطّل وما أُصلح. |
 | `CODE-GUIDE.md` | How the code is organised and how to rebuild and re-verify. | كيف ينظّم الكود وكيف يُعاد بناؤه والتحقق منه. |
 | `screenshots/` | Real screenshots of every screen, in both languages. | لقطات حقيقية لكل شاشة باللغتين. |
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+```
+
+البيانات غير مضمّنة هنا، فالسكربت يتأكد من بايثون ويترجم سكربتات البناء ويطبع أمر البناء `python3 make.py` بعد تنزيل البيانات من المصدر.
+
+```bash
+bash run.sh
+```
+
+The data is not included, so the script checks python3, compiles the build scripts and prints the build command `python3 make.py` to run after fetching the data from the source.
